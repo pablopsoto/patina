@@ -1,0 +1,15 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "patina",
+  // Served on the personal domain; the workers.dev address keeps working too.
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "patina.pablopsoto.dev", "custom_domain": true }
+  ],
+  "compatibility_date": "2026-10-01",
+  // Static site. The build writes a page for each pack, and 404.html for any other address.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
